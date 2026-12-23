@@ -1,5 +1,7 @@
 # alicatlib
 
+**Documentation:** <https://alicatlib.graysonbellamy.dev/>
+
 Python library for [Alicat Scientific](https://www.alicat.com/) instruments
 over serial — the full **{flow, pressure} × {meter, controller} × {gas,
 liquid}** matrix, plus the CODA Coriolis line. Covered prefixes include
