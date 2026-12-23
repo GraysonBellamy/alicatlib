@@ -1,4 +1,5 @@
 ---
+seo_title: "alicatlib: Python Driver for Alicat Mass Flow Controllers and Meters"
 description: Python async and sync library for Alicat instruments — mass flow meters, flow and pressure controllers, and CODA Coriolis devices.
 ---
 
